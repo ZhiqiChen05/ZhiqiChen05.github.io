@@ -17,7 +17,7 @@
 \setlength{\parskip}{2pt}
 \setlist[itemize]{leftmargin=1.2em,topsep=3pt,itemsep=2pt,parsep=0pt,partopsep=0pt}
 \titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\section}{0pt}{7pt}{4pt}
 
 \newcommand{\headerrow}[2]{%
     \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
@@ -29,12 +29,10 @@
 
 \begin{center}
     {\LARGE\textbf{Zhiqi Chen}}\\[3pt]
-    Department of Automation, Tsinghua University, Beijing, China\\[3pt]
+    Department of Automation, Tsinghua University\\[3pt]
     {\small
-    \href{mailto:zq-chen23@mails.tsinghua.edu.cn}{zq-chen23@mails.tsinghua.edu.cn}
-    \quad\textbar\quad
     \href{mailto:zqchen05@gmail.com}{zqchen05@gmail.com}
-    \quad\textbar\quad +86 18367487119\\[2pt]
+    \quad\textbar\quad
     \href{https://zhiqichen05.github.io/}{zhiqichen05.github.io}
     \quad\textbar\quad
     \href{https://github.com/zhiqichen05}{GitHub}
@@ -88,33 +86,31 @@ I aim to understand how models \textbf{acquire new capabilities} and \textbf{use
 \section*{Research Experience}
 
 \headerrow{\textbf{Independent Research Project}}{Oct 2026 -- Present}
-\textit{Project Lead} \hfill Advisor: Andrea Zanette\par
+\textit{Project Lead} \hfill Advisor: Prof. Andrea Zanette\par
 \textbf{Data Selection for Supervised Fine-Tuning}
 \begin{itemize}
     \item Designing evaluation protocols and controlled baselines to study how data selection for supervised fine-tuning shapes reasoning models.
 \end{itemize}
 
-\headerrow{\textbf{Impossible Inc.}}{Jul 2026 -- Present}
-\textit{Research Intern} \hfill Advisors: Andrea Zanette and Haiwen Feng\par
-\textbf{Code as Primitives: Agentic Learning for Robotic Control}\par
-\textit{Project Lead}
+\headerrow{\textbf{Impossible Inc.} (Remote)}{Jul 2026 -- Present}
+\textit{Research Intern} \hfill Advisors: Prof. Andrea Zanette and Dr. Haiwen Feng\par
+\textbf{Code as Primitives: Agentic Learning for Robotic Control} \hfill \textit{Project Lead}\par
 \begin{itemize}
     \item Led problem formulation, method design, implementation, and evaluation of a framework in which frontier-model agents synthesize low-level robot controllers from simulation feedback, without demonstrations.
     \item Proposed separating controller-program revision from numerical parameter search, so that each structural revision is based on focused, comparable evidence.
-    \item Frozen controllers reached over 90\% held-out success across 75 DexVerse tasks and 99.2\% (119/120) across four Adroit tasks, with no model calls during execution.
+    \item Frozen controllers reached 94.5\% mean held-out success across 75 DexVerse tasks and 99.2\% (119/120) across four Adroit tasks, with no model calls during execution.
 \end{itemize}
 
 \headerrow{\textbf{LeapLab, Tsinghua University}}{Feb 2025 -- Present}
 \textit{Research Intern} \hfill Advisor: Prof. Gao Huang\par
-\textbf{Limits of Reinforcement Learning with Verifiable Rewards}\par
-\textit{Co-First Author}
+\textbf{Limits of Reinforcement Learning with Verifiable Rewards} \hfill \textit{Co-First Author}\par
 \begin{itemize}
     \item Ran all main pass@$k$ comparisons between base and RL-trained models in the paper, spanning eleven benchmarks in math, code, and visual reasoning with up to 1,024 samples per problem.
     \item Conducted most of the paper's analyses, including perplexity analysis of reasoning traces, manual validity checks of chains of thought, and re-evaluation on filtered problems.
     \item These experiments provided the paper's core evidence that RLVR can improve single-sample accuracy while reducing coverage of solvable problems at large sampling budgets.
 \end{itemize}
 
-\headerrow{\textbf{Physical AI Research, Tsinghua University}}{Jul 2025 -- Sep 2025}
+\headerrow{\textbf{Department of Automation, Tsinghua University}}{Jul 2025 -- Sep 2025}
 \textit{Research Intern} \hfill Advisor: Prof. Changshui Zhang\par
 \textbf{Reinforcement Learning for Push--Grasp Manipulation}
 \begin{itemize}
@@ -128,6 +124,7 @@ I aim to understand how models \textbf{acquire new capabilities} and \textbf{use
 \textit{Teaching Assistant, Calculus A}
 \begin{itemize}
     \item Served for a full academic year as a second-year undergraduate, a role usually held by graduate students.
+    \item Led weekly problem sessions, wrote homework solutions, prepared review notes, and helped grade the final exam.
 \end{itemize}
 
 \section*{Honors and Awards}
@@ -144,13 +141,15 @@ I aim to understand how models \textbf{acquire new capabilities} and \textbf{use
 
 \section*{Technical Skills}
 
-\textbf{Machine learning:} SFT and RL training of large language models; large-scale sampling-based evaluation across model families; reimplementation of data-selection methods.\\
-\textbf{Frameworks:} verl, vLLM, PyTorch, Hugging Face Transformers, Ray.\\
-\textbf{Programming:} Python, C, C++. \quad \textbf{Scientific writing:} \LaTeX.
+\textbf{Machine learning:} SFT and RL training of large language models; large-scale sampling-based evaluation across model families; implementation of data-selection methods.\\
+\textbf{Tools:} verl, vLLM, PyTorch, Hugging Face Transformers, Ray; Python, C, C++, \LaTeX.
 
-% \section*{Leadership and Activities}
+\section*{Leadership and Activities}
 
-% \textbf{Men's Football Team, Department of Automation, Tsinghua University}\\
-% Captain, 2025--2026 season; player, 2023--2025 and 2026--2027 seasons, competing in the Tsinghua University Football League.
+\headerrow{\textbf{Leader}, Winter Field Study in Heilongjiang Province, team of 18}{Feb 2025}
+Department First Prize for winter field studies; Tsinghua University Bronze Award.\par
+\headerrow{\textbf{Class Officer}, Department of Automation, class of 29 students}{Sep 2024 -- Jul 2025}
+\headerrow{\textbf{Head}, Sports Association, Student Union, Department of Automation}{Jul 2025 -- Jun 2026}
+\headerrow{\textbf{Captain}, Men's Football Team, Department of Automation}{2025 -- 2026 season}
 
 \end{document}

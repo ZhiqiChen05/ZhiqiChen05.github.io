@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Zhiqi Chen is an undergraduate researcher at Tsinghua University studying reinforcement learning, reasoning in language models, and interactive learning for agents.">
-  <meta name="theme-color" content="#f8f9f6">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Zhiqi Chen | Tsinghua University">
   <meta property="og:description" content="Understanding how models acquire and use capabilities. Reinforcement learning, language model reasoning, and interactive agents.">
@@ -14,175 +14,105 @@
   <link rel="canonical" href="https://zhiqichen05.github.io/">
   <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav-shell" aria-label="Main navigation">
-      <a class="site-name" href="#about">Zhiqi Chen<span class="name-dot" aria-hidden="true">.</span></a>
-      <div class="nav-links">
-        <a href="#publications">Research</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="page-shell">
-    <section class="intro" id="about" aria-labelledby="intro-title">
-      <div class="intro-copy">
-        <!-- <p class="eyebrow">Tsinghua University · Undergraduate researcher</p> -->
-        <h1 id="intro-title">Zhiqi Chen</h1>
-        <p class="research-statement">Understanding how models <strong>acquire new capabilities</strong> and <strong>use what they already know.</strong></p>
-        <p>I study how models gain and use capabilities, and develop <strong class="key-phrase">training-data strategies and reinforcement learning methods</strong> that expand reasoning and generalization in large language models. I also use interactive learning for agents, including robots, to probe and extend what models can do.</p>
-        <p>I am a B.Eng. student in Automation at Tsinghua University and a member of the THU Tong Class (AGI Class), graduating in 2027. I work with Gao Huang at LeapLab and with Andrea Zanette and Haiwen Feng at Impossible Inc. My co-first-authored study of reinforcement learning for LLM reasoning received the <strong>NeurIPS 2025 Best Paper Runner-Up Award</strong>.</p>
-        <div class="profile-links" aria-label="Profile links">
-          <a class="cv-link" href="cv/CV_Zhiqi_Chen_202610.pdf">CV <span class="file-type">PDF</span></a>
-          <a href="mailto:zq-chen23@mails.tsinghua.edu.cn">Email</a>
-          <a href="https://scholar.google.com/citations?user=Nn2pmyQAAAAJ">Google Scholar</a>
+  <main class="page">
+    <header class="intro">
+      <div class="intro-text">
+        <h1>Zhiqi Chen</h1>
+        <p class="statement">Understanding how models <strong>acquire new capabilities</strong> and <strong>use what they already know.</strong></p>
+        <p>I study how models gain and use capabilities, and develop <strong>training-data strategies and reinforcement learning methods</strong> that expand reasoning and generalization in large language models. I also use interactive learning for agents, including robots, to probe and extend what models can do.</p>
+        <p>I am an undergraduate in Automation at Tsinghua University and a member of the THU Tong Class (AGI Class), graduating in 2027. I work with Gao Huang at LeapLab and with Andrea Zanette and Haiwen Feng at Impossible Inc. My co-first-authored study of reinforcement learning for LLM reasoning received the <strong>NeurIPS 2025 Best Paper Runner-Up Award</strong>.</p>
+        <p class="applying"><strong>I am applying for Fall 2027 PhD programs.</strong></p>
+        <p class="links">
+          <a href="mailto:zqchen05@gmail.com">Email</a> <span aria-hidden="true">/</span>
+          <a href="cv/CV_Zhiqi_Chen_202611.pdf">CV</a> <span aria-hidden="true">/</span>
+          <a href="https://scholar.google.com/citations?user=Nn2pmyQAAAAJ">Google Scholar</a> <span aria-hidden="true">/</span>
           <a href="https://github.com/zhiqichen05">GitHub</a>
-        </div>
-        <p class="application-note"><span class="status-dot" aria-hidden="true"></span> <span>Applying for <strong>Fall 2027 PhD programs.</strong></span></p>
+        </p>
       </div>
-      <figure class="portrait">
-        <img src="image/portrait.jpg" alt="Zhiqi Chen at the Allianz Arena, wearing a Bayern Munich jersey" width="899" height="900" fetchpriority="high" decoding="async">
-        <figcaption>At the Allianz Arena</figcaption>
-      </figure>
-    </section>
+      <img class="photo" src="image/portrait.jpg" alt="Zhiqi Chen at the Allianz Arena, wearing a Bayern Munich jersey" width="899" height="900" fetchpriority="high" decoding="async">
+    </header>
 
-    <section class="section" id="publications" aria-labelledby="research-title">
-      <div class="section-heading">
-        <h2 id="research-title">Selected research</h2>
-        <p>Publications &amp; research projects <span aria-hidden="true">/</span> * Equal contribution</p>
-      </div>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <p class="note">* Equal contribution</p>
 
-      <article class="research-item" id="limit-of-rlvr" aria-labelledby="rlvr-title">
-        <div class="research-category"><span class="work-number" aria-hidden="true">01</span><span>LLM reasoning</span></div>
-        <div class="research-content">
-          <p class="work-type">Conference paper <span class="role-badge">Co-first author</span></p>
-          <h3 id="rlvr-title"><a href="https://arxiv.org/abs/2504.13837">Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?</a></h3>
-          <p class="authors">Yang Yue*, <strong>Zhiqi Chen*</strong>, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang</p>
-          <div class="venues">
-            <p><strong>NeurIPS 2025</strong> · Oral <span class="award">Best Paper Runner-Up</span></p>
-            <p><strong>ICML 2025 AI4Math Workshop</strong> · Oral <span class="award">Best Paper</span></p>
-          </div>
-          <p>Across the models and benchmarks we studied, RLVR <strong>improved single-sample accuracy</strong> but <strong>reduced coverage of solvable problems</strong> at large sampling budgets.</p>
-          <p class="contribution"><strong>My contribution.</strong> As co-first author, I ran <strong>all main pass@k comparisons</strong> in the paper, across math, code, and visual reasoning, and conducted <strong>most of its analyses</strong>, including the perplexity analysis.</p>
-          <div class="work-links" aria-label="RLVR resources">
-            <a href="https://arxiv.org/abs/2504.13837">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://arxiv.org/pdf/2504.13837">PDF <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/LeapLabTHU/limit-of-RLVR">Code <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
+      <article class="pub">
+        <h3><a href="https://arxiv.org/abs/2504.13837">Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?</a></h3>
+        <p class="authors">Yang Yue*, <strong>Zhiqi Chen*</strong>, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang</p>
+        <p class="venue"><em>NeurIPS 2025</em>, Oral &nbsp;·&nbsp; <span class="award">Best Paper Runner-Up</span><br>
+          <em>ICML 2025 AI4Math Workshop</em>, Oral &nbsp;·&nbsp; <span class="award">Best Paper</span></p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2504.13837">paper</a> <span aria-hidden="true">/</span> <a href="https://github.com/LeapLabTHU/limit-of-RLVR">code</a> <button class="toggle" type="button" aria-expanded="false" aria-controls="desc-rlvr" aria-label="Show summary" title="Show summary" hidden><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
+        <div class="desc" id="desc-rlvr"><div><p>RLVR <strong>improved single-sample accuracy</strong> but <strong>reduced coverage of solvable problems</strong> at large sampling budgets. I ran <strong>all main pass@k comparisons</strong>, across math, code, and visual reasoning, and conducted <strong>most of the analyses</strong>.</p></div></div>
       </article>
 
-      <article class="research-item" id="code-as-primitives" aria-labelledby="code-title">
-        <div class="research-category"><span class="work-number" aria-hidden="true">02</span><span>Interactive agents</span></div>
-        <div class="research-content">
-          <p class="work-type">Research blog · 2026 <span class="role-badge">Project lead</span></p>
-          <h3 id="code-title"><a href="https://zhiqichen05.github.io/Code-as-Primitives/">Code as Primitives: Harnessing Frontier Models to Synthesize Low-Level Robotic Skills</a></h3>
-          <p class="authors"><strong>Zhiqi Chen*</strong>, Djengo Cyun-Jyun Fang*, Guanning Zeng, Xiuyu Li, Haiwen Feng, Andrea Zanette</p>
-          <p>We use frontier language models to synthesize robotic controllers and refine them through simulation feedback, without demonstrations. The language model stays frozen, and the resulting controllers reach over 90% held-out success across 75 DexVerse tasks and 99.2% across four Adroit tasks, with no model calls during execution.</p>
-          <p class="contribution"><strong>My contribution.</strong> I led <strong>problem formulation, method design, implementation, and evaluation.</strong> I proposed <strong>separating controller-program revision from numerical parameter search</strong> to give the agent focused feedback for improving its design.</p>
-          <div class="work-links" aria-label="Code as Primitives resources">
-            <a href="https://zhiqichen05.github.io/Code-as-Primitives/">Read the research blog <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
+      <article class="pub">
+        <h3><a href="https://zhiqichen05.github.io/Code-as-Primitives/">Code as Primitives: Harnessing Frontier Models to Synthesize Low-Level Robotic Skills</a></h3>
+        <p class="authors"><strong>Zhiqi Chen*</strong>, Djengo Cyun-Jyun Fang*, Guanning Zeng, Xiuyu Li, Haiwen Feng, Andrea Zanette</p>
+        <p class="venue"><em>Research blog</em>, 2026 &nbsp;·&nbsp; <strong>Project lead</strong></p>
+        <p class="pub-links"><a href="https://zhiqichen05.github.io/Code-as-Primitives/">blog</a> <button class="toggle" type="button" aria-expanded="false" aria-controls="desc-cap" aria-label="Show summary" title="Show summary" hidden><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
+        <div class="desc" id="desc-cap"><div><p>Frontier language models synthesize robotic controllers and refine them through simulation feedback, without demonstrations. I <strong>led problem formulation, method design, implementation, and evaluation</strong>.</p></div></div>
       </article>
 
-      <article class="research-item" id="push-grasp" aria-labelledby="robotics-title">
-        <div class="research-category"><span class="work-number" aria-hidden="true">03</span><span>Robot learning</span></div>
-        <div class="research-content">
-          <p class="work-type">Conference paper · ICRA 2026</p>
-          <h3 id="robotics-title"><a href="https://doi.org/10.1109/ICRA57385.2026.11695822">Learning Push-Grasp Synergy for Occluded Objects in Cluttered Environments</a></h3>
-          <p class="authors">Ziang Li, Haorui Wu, <strong>Zhiqi Chen</strong>, Haozhe Zhang, Yuzhe Huang, Changshui Zhang</p>
-          <p>Reinforcement learning for coordinated pushing and grasping in clutter. I contributed to physical robot deployment and experimental validation.</p>
-          <div class="work-links" aria-label="Push-grasp resources">
-            <a href="https://ieeexplore.ieee.org/document/11695822">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://doi.org/10.1109/ICRA57385.2026.11695822">DOI <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
+      <article class="pub">
+        <h3><a href="https://doi.org/10.1109/ICRA57385.2026.11695822">Learning Push-Grasp Synergy for Occluded Objects in Cluttered Environments</a></h3>
+        <p class="authors">Ziang Li, Haorui Wu, <strong>Zhiqi Chen</strong>, Haozhe Zhang, Yuzhe Huang, Changshui Zhang</p>
+        <p class="venue"><em>ICRA 2026</em></p>
+        <p class="pub-links"><a href="https://ieeexplore.ieee.org/document/11695822">paper</a> <button class="toggle" type="button" aria-expanded="false" aria-controls="desc-pushgrasp" aria-label="Show summary" title="Show summary" hidden><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
+        <div class="desc" id="desc-pushgrasp"><div><p>Reinforcement learning for coordinated pushing and grasping in clutter. I contributed to physical robot deployment and experimental validation.</p></div></div>
       </article>
 
-      <aside class="ongoing-research" aria-labelledby="ongoing-title">
-        <p class="eyebrow">Ongoing research</p>
-        <h3 id="ongoing-title">Data selection for supervised fine-tuning</h3>
-        <p>I am leading a new project on data selection for supervised fine-tuning of reasoning models. I started it independently in October 2026, and Andrea Zanette now advises it.</p>
-      </aside>
+      <p class="ongoing"><em>Ongoing.</em> I am leading a new project on <strong>data selection for supervised fine-tuning</strong> of reasoning models. I started it independently in October 2026, and Andrea Zanette now advises it.</p>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><h2 id="experience-title">Research experience</h2></div>
-      <div class="experience-list">
-        <article class="experience-item">
-          <p class="date">Feb 2025 – Present</p>
-          <div>
-            <h3>LeapLab <span class="institution">/ Tsinghua University</span></h3>
-            <p class="role">Research Intern · Advisor: Gao Huang</p>
-            <p>Reinforcement learning and reasoning in language models; co-first author of the Limits of RLVR study.</p>
-          </div>
-        </article>
-        <article class="experience-item">
-          <p class="date">Jul 2026 – Present</p>
-          <div>
-            <h3>Impossible Inc.</h3>
-            <p class="role">Research Intern · Advisors: Andrea Zanette and Haiwen Feng</p>
-            <p>Interactive learning for robotic control; leading Code as Primitives.</p>
-          </div>
-        </article>
-        <article class="experience-item">
-          <p class="date">Jul – Sep 2025</p>
-          <div>
-            <h3>Physical AI Research <span class="institution">/ Tsinghua University</span></h3>
-            <p class="role">Research Intern · Advisor: Changshui Zhang</p>
-            <p>Reinforcement learning for manipulation, with physical robot deployment and evaluation.</p>
-          </div>
-        </article>
-      </div>
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ul class="rows">
+        <li><span><strong>LeapLab, Tsinghua University</strong><span class="sub">Research Intern · Advisor: Gao Huang</span></span><span class="date">Feb 2025 – Present</span></li>
+        <li><span><strong>Impossible Inc.</strong><span class="sub">Research Intern · Advisors: Andrea Zanette and Haiwen Feng</span></span><span class="date">Jul 2026 – Present</span></li>
+        <li><span><strong>Department of Automation, Tsinghua University</strong><span class="sub">Research Intern · Advisor: Changshui Zhang</span></span><span class="date">Jul – Sep 2025</span></li>
+      </ul>
     </section>
 
-    <div class="background-grid">
-      <section class="section" id="education" aria-labelledby="education-title">
-        <div class="section-heading"><h2 id="education-title">Education</h2></div>
-        <h3>Tsinghua University</h3>
-        <p class="degree">B.Eng. in Automation</p>
-        <p class="date">Aug 2023 – 2027 (expected)</p>
-        <p class="academic-record"><strong>4.0 / 4.0</strong> GPA <span aria-hidden="true">·</span> <strong>1 / 173</strong> rank</p>
-        <p class="record-note">As of July 2026</p>
-        <p>Member of the THU Tong Class (AGI Class), an interdisciplinary AI training program, since February 2024.</p>
-      </section>
-
-      <section class="section" id="honors" aria-labelledby="honors-title">
-        <div class="section-heading"><h2 id="honors-title">Selected honors</h2></div>
-        <ul class="honors-list">
-          <li><span class="date">2025</span><div><strong>NeurIPS Best Paper Runner-Up</strong><span class="honor-detail">Co-first author; also ICML 2025 AI4Math Workshop Best Paper</span></div></li>
-          <li><span class="date">2026</span><div><strong>SenseTime Scholarship</strong><span class="honor-detail">Awarded to 30 undergraduates annually</span></div></li>
-          <li><span class="date">2025, 2024</span><div><strong>National Scholarship of China</strong></div></li>
-          <li><span class="date">2025</span><div><strong>Person of the Year</strong><span class="honor-detail">Department of Automation, Tsinghua</span></div></li>
-          <li><span class="date">2025</span><div><strong>Huang-Yicong AGI Scholarship</strong></div></li>
-          <li><span class="date">2025</span><div><strong>Zheng-Weimin Scholarship</strong><span class="honor-detail">First Prize</span></div></li>
-        </ul>
-      </section>
-    </div>
-
-    <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div>
-        <p class="eyebrow">Beyond research</p>
-        <p>I play for the Department of Automation men's football team at Tsinghua and served as captain during the 2025–2026 season.</p>
-      </div>
-      <div>
-        <h2 id="contact-title">Get in touch</h2>
-        <a class="email-link" href="mailto:zq-chen23@mails.tsinghua.edu.cn">zq-chen23@mails.tsinghua.edu.cn</a>
-        <a class="email-link" href="mailto:zqchen05@gmail.com">zqchen05@gmail.com</a>
-        <p class="location">Tsinghua University · Beijing, China</p>
-      </div>
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ul class="rows">
+        <li><span><strong>Tsinghua University</strong>, B.Eng. in Automation<span class="sub"><strong>GPA 4.0/4.0, rank 1/173</strong> (as of July 2026)</span><span class="sub">THU Tong Class (AGI Class) since February 2024</span></span><span class="date">Aug 2023 – 2027 (expected)</span></li>
+      </ul>
     </section>
+
+    <section id="honors" aria-labelledby="honors-title">
+      <h2 id="honors-title">Selected Honors</h2>
+      <ul class="rows">
+        <li><span><strong>NeurIPS 2025 Best Paper Runner-Up Award</strong>, as co-first author</span><span class="date">2025</span></li>
+        <li><span><strong>ICML 2025 AI4Math Workshop Best Paper Award</strong>, as co-first author</span><span class="date">2025</span></li>
+        <li><span><strong>SenseTime Scholarship</strong>, awarded to 30 undergraduates annually</span><span class="date">2026</span></li>
+        <li><span><strong>National Scholarship of China</strong></span><span class="date">2025, 2024</span></li>
+        <li><span><strong>Person of the Year</strong>, Department of Automation, Tsinghua</span><span class="date">2025</span></li>
+        <li><span><strong>Huang-Yicong AGI Scholarship</strong></span><span class="date">2025</span></li>
+        <li><span><strong>Zheng-Weimin Scholarship, First Prize</strong></span><span class="date">2025</span></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Outside research, I play for the Department of Automation men's football team at Tsinghua and served as captain during the 2025–2026 season.</p>
+      <p class="updated">Last updated December 2026</p>
+    </footer>
   </main>
-
-  <footer class="site-footer page-shell">
-    <p>© 2026 Zhiqi Chen</p>
-    <p>Updated November 2026 <span aria-hidden="true">·</span> <a href="#about">Back to top ↑</a></p>
-  </footer>
+  <script>
+    document.querySelectorAll(".toggle").forEach(function (btn) {
+      var desc = document.getElementById(btn.getAttribute("aria-controls"));
+      btn.hidden = false;
+      btn.addEventListener("click", function () {
+        var open = btn.getAttribute("aria-expanded") !== "true";
+        btn.setAttribute("aria-expanded", String(open));
+        btn.setAttribute("aria-label", open ? "Hide summary" : "Show summary");
+        btn.title = open ? "Hide summary" : "Show summary";
+        desc.classList.toggle("open", open);
+      });
+    });
+  </script>
 </body>
 </html>
